@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ClientTestimonials } from "@/components/client-testimonials";
 import { FaqSection } from "@/components/faq-section";
 import { ProcessSection } from "@/components/process-section";
 import { SiteFooter } from "@/components/site-footer";
@@ -14,8 +15,7 @@ import {
   prMediaLogos,
   prProcessSteps,
   prRelatedServices,
-  prStories,
-  prTestimonials
+  prStories
 } from "@/lib/press-page-data";
 import { getServiceBySlug } from "@/lib/site-data";
 
@@ -220,25 +220,7 @@ export default function PressReleaseMediaOutreachPage() {
           </div>
         </section>
 
-        <section className="mpr-im-testimonials section bg-white">
-          <div className="container">
-            <div className="mpr-im-section-head">
-              <span className="mpr-kicker">TESTIMONIALS</span>
-              <h2 className="mpr-section-title">What Clients Say</h2>
-            </div>
-            <div className="mpr-im-testimonials__grid">
-              {prTestimonials.map((item, index) => (
-                <article key={index} className="mpr-im-testimonial">
-                  <p className="mpr-im-testimonial__quote">{item.quote}</p>
-                  <strong>{item.name}</strong>
-                  <span>
-                    {item.title}, {item.company}
-                  </span>
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
+        <ClientTestimonials title="What Clients Say" kicker="TESTIMONIALS" />
 
         <FaqSection faqs={[...prFaqs]} />
 

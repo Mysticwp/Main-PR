@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ApproachIcon, ChannelIcon } from "@/components/im-icons";
+import { ClientTestimonials } from "@/components/client-testimonials";
 import { FaqSection } from "@/components/faq-section";
 import { InfluencerDirectory } from "@/components/influencer-directory";
 import { ProcessSection } from "@/components/process-section";
@@ -15,7 +16,6 @@ import {
   imFaqs,
   imRelatedServices,
   imStories,
-  imTestimonials,
   imTiers
 } from "@/lib/influencer-page-data";
 import { getServiceBySlug } from "@/lib/site-data";
@@ -264,25 +264,7 @@ export default function InfluencerMarketingPage() {
 
         <InfluencerDirectory />
 
-        <section className="mpr-im-testimonials section bg-white">
-          <div className="container">
-            <div className="mpr-im-section-head">
-              <span className="mpr-kicker">TESTIMONIALS</span>
-              <h2 className="mpr-section-title">What Clients Say</h2>
-            </div>
-            <div className="mpr-im-testimonials__grid">
-              {imTestimonials.map((item, index) => (
-                <article key={index} className="mpr-im-testimonial">
-                  <p className="mpr-im-testimonial__quote">{item.quote}</p>
-                  <strong>{item.name}</strong>
-                  <span>
-                    {item.title}, {item.company}
-                  </span>
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
+        <ClientTestimonials title="What Clients Say" kicker="TESTIMONIALS" />
 
         <FaqSection faqs={[...imFaqs]} />
 

@@ -3,7 +3,15 @@
 import { useEffect, useState } from "react";
 import { clientTestimonials } from "@/lib/testimonials-data";
 
-export function ClientTestimonials() {
+type ClientTestimonialsProps = {
+  title?: string;
+  kicker?: string;
+};
+
+export function ClientTestimonials({
+  title = "What our clients say",
+  kicker = "CLIENT VOICES"
+}: ClientTestimonialsProps) {
   const [active, setActive] = useState(0);
   const total = clientTestimonials.length;
   const item = clientTestimonials[active];
@@ -15,7 +23,7 @@ export function ClientTestimonials() {
     return () => window.clearInterval(id);
   }, [total]);
 
-  const title = item.project
+  const companyTitle = item.project
     ? `${item.company} | ${item.project}`
     : item.company;
 
@@ -24,8 +32,8 @@ export function ClientTestimonials() {
       <div className="container">
         <div className="mpr-testimonials__head">
           <div>
-            <span className="mpr-kicker">CLIENT VOICES</span>
-            <h2 className="mpr-section-title">What our clients say</h2>
+            <span className="mpr-kicker">{kicker}</span>
+            <h2 className="mpr-section-title">{title}</h2>
           </div>
           <div className="mpr-testimonials__nav">
             <button
@@ -48,7 +56,7 @@ export function ClientTestimonials() {
         </div>
 
         <article className="mpr-testimonials__panel" key={item.company + item.project}>
-          <p className="mpr-testimonials__company">{title}</p>
+          <p className="mpr-testimonials__company">{companyTitle}</p>
           <p className="mpr-testimonials__tags">{item.tags.join(" · ")}</p>
           <blockquote className="mpr-testimonials__quote">
             “{item.quote}”
