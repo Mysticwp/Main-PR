@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ClientTestimonials } from "@/components/client-testimonials";
 import { CreatorReelsSection } from "@/components/creator-reels";
 import { FaqSection } from "@/components/faq-section";
 import { FeaturedCarousel } from "@/components/featured-carousel";
@@ -254,6 +255,9 @@ export default async function HomePage() {
         <div id="stories">
           <StoriesSlider stories={[...successStories]} />
         </div>
+
+        {/* 6b. Client testimonials */}
+        <ClientTestimonials />
 
         {/* 7. Our Best Client Publications */}
         <FeaturedCarousel />

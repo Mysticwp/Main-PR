@@ -3075,6 +3075,121 @@ img {
   font-size: clamp(2rem, 3.2vw, 2.6rem);
 }
 
+.mpr-testimonials {
+  background: #fff;
+  color: #111;
+}
+
+.mpr-testimonials__head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 2.25rem;
+}
+
+.mpr-testimonials__nav {
+  display: flex;
+  gap: 0.65rem;
+}
+
+.mpr-testimonials__arrow {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.14);
+  background: #fff;
+  color: #111;
+  font-size: 1.1rem;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.mpr-testimonials__arrow:hover {
+  background: var(--logo-purple);
+  border-color: var(--logo-purple);
+  color: #fff;
+}
+
+.mpr-testimonials__panel {
+  max-width: 52rem;
+  min-height: 16rem;
+}
+
+.mpr-testimonials__company {
+  margin: 0 0 0.55rem;
+  font-size: clamp(1.35rem, 2.4vw, 1.85rem);
+  font-weight: var(--fw-heading);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: #111;
+}
+
+.mpr-testimonials__tags {
+  margin: 0 0 1.5rem;
+  color: var(--logo-purple);
+  font-size: 0.92rem;
+  font-weight: var(--fw-ui);
+  letter-spacing: 0.02em;
+}
+
+.mpr-testimonials__quote {
+  margin: 0 0 1.5rem;
+  color: #2a2a2a;
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
+  font-weight: var(--fw-body);
+  line-height: 1.55;
+  letter-spacing: -0.01em;
+}
+
+.mpr-testimonials__cite {
+  display: block;
+  font-style: normal;
+  color: #666;
+  font-size: 0.98rem;
+  font-weight: var(--fw-ui);
+}
+
+.mpr-testimonials__dots {
+  display: flex;
+  gap: 0.55rem;
+  margin-top: 2rem;
+}
+
+.mpr-testimonials__dots button {
+  width: 0.55rem;
+  height: 0.55rem;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.18);
+  padding: 0;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    width 0.2s ease;
+}
+
+.mpr-testimonials__dots button.is-active {
+  width: 1.5rem;
+  background: var(--logo-purple);
+}
+
+@media (max-width: 767px) {
+  .mpr-testimonials__head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .mpr-testimonials__panel {
+    min-height: 0;
+  }
+}
+
 .mpr-im-testimonials {
   padding-top: 1rem;
   padding-bottom: 4.5rem;
