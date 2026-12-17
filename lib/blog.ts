@@ -22,28 +22,31 @@ type WpPost = {
 
 const fallbackPosts: BlogPost[] = [
   {
-    title: "The Ethics of AI in PR: Navigating Transparency in Automated Press Releases",
-    slug: "ethics-of-ai-in-pr-transparency-automated-press-releases",
-    href: "https://mysticpr.com/ethics-of-ai-in-pr-transparency-automated-press-releases/",
-    date: "2026-07-27",
+    title: "The Zero-Click Search Survival Guide: How PR Keeps UAE Brands Visible",
+    slug: "zero-click-search-pr-uae",
+    href: "https://mysticpr.com/zero-click-search-pr-uae/",
+    date: "2026-10-26",
     excerpt:
-      "As generative tools move into full-release production, transparency has become the defining ethical line for PR teams in 2026."
+      "How PR teams keep UAE brands discoverable when search answers appear without a click.",
+    image: "/remote/2026/10/Blog-post-2.webp"
   },
   {
-    title: "Voice Search PR: Optimizing Your Brand’s Narrative for Smart Assistants",
-    slug: "voice-search-pr-optimizing-brand-narrative-smart-assistants",
-    href: "https://mysticpr.com/voice-search-pr-optimizing-brand-narrative-smart-assistants/",
-    date: "2026-07-21",
+    title: "Bilingual PR for UAE E-Commerce & B2B: How to Win Citations in Arabic and English",
+    slug: "bilingual-pr-uae-ai-citations-arabic-english",
+    href: "https://mysticpr.com/bilingual-pr-uae-ai-citations-arabic-english/",
+    date: "2026-10-15",
     excerpt:
-      "How brands in the UAE can structure narratives that surface clearly when audiences ask smart assistants for recommendations."
+      "Practical bilingual storytelling that earns citations across Arabic and English discovery surfaces in the UAE.",
+    image: "/remote/2026/10/Blog-post-1-1.webp"
   },
   {
-    title: "Press Release Distribution in the UAE: What Actually Works in 2026",
-    slug: "press-release-distribution-uae-what-works-2026",
-    href: "https://mysticpr.com/press-release-distribution-uae-what-works-2026/",
-    date: "2026-06-30",
+    title: "Crisis Management Playbook for UAE Businesses: A Step-by-Step Response",
+    slug: "crisis-management-playbook-uae-businesses",
+    href: "https://mysticpr.com/crisis-management-playbook-uae-businesses/",
+    date: "2026-09-28",
     excerpt:
-      "A practical look at distribution channels, timing, and media targeting that still earn coverage across the UAE."
+      "A clear response framework for UAE businesses when reputation pressure hits and speed matters.",
+    image: "/remote/2026/09/Crisis-Management-Playbook.webp"
   }
 ];
 
@@ -66,7 +69,29 @@ function formatDate(value: string) {
   }).format(new Date(value));
 }
 
+function localizeWpImage(url?: string) {
+  if (!url) return undefined;
+  try {
+    const parsed = new URL(url, siteUrl);
+    if (!parsed.pathname.includes("/wp-content/uploads/")) return url;
+    return `/remote/${parsed.pathname.replace(/^\/wp-content\/uploads\//, "")}`;
+  } catch {
+    return url;
+  }
+}
+
+function withFallbackImage(post: BlogPost): BlogPost {
+  if (post.image) return post;
+  const match = fallbackPosts.find((item) => item.slug === post.slug);
+  return match?.image ? { ...post, image: match.image } : post;
+}
+
 export async function getLatestPosts(limit = 3): Promise<BlogPost[]> {
+  const localFallback = fallbackPosts.slice(0, limit).map((post) => ({
+    ...post,
+    date: formatDate(post.date)
+  }));
+
   try {
     const response = await fetch(
       `${siteUrl}/wp-json/wp/v2/posts?per_page=${limit}&_embed=1`,
@@ -76,23 +101,22 @@ export async function getLatestPosts(limit = 3): Promise<BlogPost[]> {
     );
 
     if (!response.ok) {
-      return fallbackPosts.slice(0, limit);
+      return localFallback;
     }
 
     const posts = (await response.json()) as WpPost[];
 
-    return posts.map((post) => ({
-      title: stripHtml(post.title.rendered),
-      slug: post.slug,
-      href: post.link,
-      date: formatDate(post.date),
-      excerpt: stripHtml(post.excerpt.rendered).slice(0, 160),
-      image: post._embedded?.["wp:featuredmedia"]?.[0]?.source_url
-    }));
+    return posts.map((post) =>
+      withFallbackImage({
+        title: stripHtml(post.title.rendered),
+        slug: post.slug,
+        href: post.link,
+        date: formatDate(post.date),
+        excerpt: stripHtml(post.excerpt.rendered).slice(0, 160),
+        image: localizeWpImage(post._embedded?.["wp:featuredmedia"]?.[0]?.source_url)
+      })
+    );
   } catch {
-    return fallbackPosts.slice(0, limit).map((post) => ({
-      ...post,
-      date: formatDate(post.date)
-    }));
+    return localFallback;
   }
 }
