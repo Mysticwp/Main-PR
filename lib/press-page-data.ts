@@ -1,5 +1,4 @@
-export const prHeroImage =
-  "https://mysticpr.com/wp-content/uploads/2024/11/Media-Outreach.jpg";
+export const prHeroImage = "/collages/press-hero-art.webp";
 
 export const prClientLogos = [
   {
@@ -212,8 +211,7 @@ export const prMediaLogos = [
 export const prStories = [
   {
     title: "Belle Reve Launch - Zimaya Properties",
-    image:
-      "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-01.jpg",
+    image: "/case-studies/zimaya-properties.webp",
     metric: "20+",
     metricLabel: "UAE & regional publications",
     outcome:

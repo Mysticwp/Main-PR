@@ -39,7 +39,7 @@ export function SiteFooter() {
         <div>
           <h5>SAY HELLO</h5>
           <p>
-            <a href="tel:+971526293578">+971 52 629 3578</a>
+            <a href="tel:+971581759326">+971 58 175 9326</a>
           </p>
           <p>
             <a href="mailto:hello@mysticpr.com">hello@mysticpr.com</a>

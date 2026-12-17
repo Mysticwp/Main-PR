@@ -90,7 +90,7 @@ export default function RootLayout({
       addressLocality: "Dubai",
       addressCountry: "AE"
     },
-    telephone: "+971526293578",
+    telephone: "+971581759326",
     email: "business@mystic-advertising.com"
   };
 

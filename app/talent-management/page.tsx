@@ -12,7 +12,6 @@ import {
   tmCategories,
   tmFaqs,
   tmHeroImage,
-  tmHeroVideo,
   tmHireTypes,
   tmRegisterCategories,
   tmRelatedServices,
@@ -117,16 +116,21 @@ export default function TalentManagementPage() {
                 </a>
               </div>
             </div>
-            <div className="mpr-im-hero__media">
-              <video
-                src={tmHeroVideo}
-                autoPlay
-                muted
-                loop
-                playsInline
-                preload="metadata"
-                aria-label="Mystic PR talent management showreel"
-              />
+            <div className="mpr-im-hero__media mpr-im-hero__media--collage">
+              <div className="mpr-collage mpr-collage--talent">
+                <figure className="mpr-collage__item mpr-collage__item--1">
+                  <img src="/talent/hero-1.webp" alt="Talent portrait" loading="eager" />
+                </figure>
+                <figure className="mpr-collage__item mpr-collage__item--2">
+                  <img src="/talent/hero-2.webp" alt="Lifestyle talent shoot" loading="eager" />
+                </figure>
+                <figure className="mpr-collage__item mpr-collage__item--3">
+                  <img src="/talent/hero-3.webp" alt="On-set talent content" loading="eager" />
+                </figure>
+                <figure className="mpr-collage__item mpr-collage__item--4">
+                  <img src="/talent/hero-4.webp" alt="Brand campaign talent" loading="eager" />
+                </figure>
+              </div>
             </div>
           </div>
         </section>

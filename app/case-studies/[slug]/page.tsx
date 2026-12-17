@@ -5,9 +5,9 @@ import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { SmoothScroll } from "@/components/smooth-scroll";
 import {
-  caseStudies,
   getCaseStudyBySlug,
-  getCaseStudySlugs
+  getCaseStudySlugs,
+  getPublishedCaseStudies
 } from "@/lib/case-studies";
 
 type PageProps = {
@@ -45,7 +45,9 @@ export default async function CaseStudyPage({ params }: PageProps) {
   const study = getCaseStudyBySlug(slug);
   if (!study) notFound();
 
-  const related = caseStudies.filter((item) => item.slug !== study.slug).slice(0, 3);
+  const related = getPublishedCaseStudies()
+    .filter((item) => item.slug !== study.slug)
+    .slice(0, 3);
   const [galleryLead, ...galleryRest] = study.gallery;
 
   return (

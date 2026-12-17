@@ -57,6 +57,12 @@ export const imApproach = [
     icon: "search"
   },
   {
+    title: "Negotiation & Confirmation",
+    description:
+      "Securing rates, finalising deliverables, and confirming influencer and media partnerships.",
+    icon: "deal"
+  },
+  {
     title: "Strategic Planning",
     description:
       "We craft a custom campaign strategy and handpick influencers who align with your brand and target demographic, from nano to celebrity tier.",
@@ -117,7 +123,7 @@ export const imTiers = [
 
 export const imWork = [
   {
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-01.jpg",
+    image: "/case-studies/zimaya-properties.webp",
     title: "Zimaya - Beauty Launch Campaign",
     objective:
       "Build awareness for a new beauty product line in the UAE market.",
@@ -139,7 +145,7 @@ export const imWork = [
 export const imStories = [
   {
     title: "Zimaya - Beauty Launch Campaign",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-01.jpg",
+    image: "/case-studies/zimaya-properties.webp",
     metric: "Micro + Nano",
     metricLabel: "Influencer tier",
     outcome:

@@ -34,19 +34,11 @@ export default function ContactPage() {
               <article>
                 <h2>Get In touch</h2>
                 <p>
-                  <a href="tel:+971526293578">+971 52 629 3578</a>
+                  <a href="tel:+971581759326">+971 58 175 9326</a>
                   <br />
                   <a href="mailto:business@mystic-advertising.com">
                     business@mystic-advertising.com
                   </a>
-                </p>
-              </article>
-              <article>
-                <h2>Training Hours</h2>
-                <p>
-                  Mon- Fri: 9am- 8pm
-                  <br />
-                  Saturday: 10am-4pm
                 </p>
               </article>
             </div>

@@ -68,6 +68,11 @@ export const services: ServicePage[] = [
           "We start by getting to know your brand inside out. Through thorough research, we uncover what makes you stand out and define your ideal audience—because understanding your business is key to creating the right buzz."
       },
       {
+        title: "Negotiation & Confirmation",
+        description:
+          "Securing rates, finalising deliverables, and confirming influencer and media partnerships."
+      },
+      {
         title: "Strategic Planning",
         description:
           "Next, we craft a custom strategy and handpick influencers who not only vibe with your brand but also align with your target demographic."
@@ -663,7 +668,7 @@ export const faqs = [
   {
     question: "How do we get started with Mystic PR?",
     answer:
-      "Reach out through our contact page or call +971 52 629 3578. We'll schedule a discovery call to understand your goals, then propose a tailored PR strategy and timeline."
+      "Reach out through our contact page or call +971 58 175 9326. We'll schedule a discovery call to understand your goals, then propose a tailored PR strategy and timeline."
   }
 ];
 

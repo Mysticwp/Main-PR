@@ -1,9 +1,15 @@
 import type { Metadata } from "next";
-import { AboutBuzzRing } from "@/components/about-buzz-ring";
+import { PhotoCollage } from "@/components/photo-collage";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { SmoothScroll } from "@/components/smooth-scroll";
 import { aboutTeam, aboutValues } from "@/lib/site-data";
+
+const aboutHeroCollage = [
+  { src: "/collages/about-1.webp", alt: "Mystic PR team at a brand event" },
+  { src: "/collages/about-2.webp", alt: "Mystic PR campaign activation for Orchid Living" },
+  { src: "/collages/about-3.webp", alt: "Mystic PR team with partners" }
+];
 
 export const metadata: Metadata = {
   title: "About Mystic PR - Our Vision & Expertise",
@@ -37,7 +43,7 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <AboutBuzzRing />
+            <PhotoCollage items={aboutHeroCollage} variant="about" />
           </div>
         </section>
 

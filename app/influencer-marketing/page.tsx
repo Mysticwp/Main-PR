@@ -230,8 +230,9 @@ export default function InfluencerMarketingPage() {
             </div>
             <div className="mpr-im-why__media">
               <img
-                src="https://mysticpr.com/wp-content/uploads/2024/11/img-51-copyright.jpg"
-                alt="Influencer marketing campaign visual"
+                src="/influencer/why-us.webp"
+                alt="Mystic PR influencer talent roster"
+                loading="lazy"
               />
             </div>
           </div>

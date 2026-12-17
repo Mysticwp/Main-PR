@@ -79,13 +79,6 @@ export function SiteHeader({
             </div>
           </div>
           <Link
-            href="/blogs"
-            className={activeHref === "/blogs" ? "is-active" : undefined}
-            onClick={() => setOpen(false)}
-          >
-            Insights
-          </Link>
-          <Link
             href="/contact"
             className={activeHref === "/contact" ? "is-active" : undefined}
             onClick={() => setOpen(false)}

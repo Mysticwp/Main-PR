@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ClientTestimonials } from "@/components/client-testimonials";
 import { FaqSection } from "@/components/faq-section";
+import { PressHeroCollage } from "@/components/press-hero-collage";
 import { ProcessSection } from "@/components/process-section";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
@@ -110,8 +111,8 @@ export default function PressReleaseMediaOutreachPage() {
                 Get Media Coverage
               </a>
             </div>
-            <div className="mpr-pr-hero__media">
-              <img src={prHeroImage} alt="Press release and media outreach in Dubai" />
+            <div className="mpr-pr-hero__media" aria-label="Client press coverage collage">
+              <PressHeroCollage />
             </div>
           </div>
         </section>
@@ -213,8 +214,9 @@ export default function PressReleaseMediaOutreachPage() {
             </div>
             <div className="mpr-im-why__media">
               <img
-                src="https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-06.jpg"
-                alt="Media outreach campaign visual"
+                src="/press/why-media-outreach.webp"
+                alt="Media outreach workspace with press publications on laptop"
+                loading="lazy"
               />
             </div>
           </div>

@@ -7,6 +7,40 @@ function ApproachIcon({ name }: { name: string }) {
       </svg>
     );
   }
+  if (name === "deal") {
+    return (
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <path
+          d="M14 28c2.5-3 5.5-5 10-5s7.5 2 10 5"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2.2"
+          strokeLinecap="round"
+        />
+        <path
+          d="M18 22c0-3.3 2.7-6 6-6s6 2.7 6 6"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2.2"
+        />
+        <path
+          d="M12 34h24M16 34v4M32 34v4"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2.2"
+          strokeLinecap="round"
+        />
+        <path
+          d="M20 18l2.5 2.5L28 15"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2.2"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+      </svg>
+    );
+  }
   if (name === "plan") {
     return (
       <svg viewBox="0 0 48 48" aria-hidden="true">

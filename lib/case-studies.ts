@@ -24,6 +24,8 @@ export type CaseStudy = {
   services: string[];
   quote: string;
   quoteBy: string;
+  /** When true, hidden from carousels, sitemap, and public listings */
+  hidden?: boolean;
 };
 
 export const caseStudies: CaseStudy[] = [
@@ -34,12 +36,11 @@ export const caseStudies: CaseStudy[] = [
     industry: "Real Estate",
     year: "2024",
     location: "Dubai, UAE",
-    image:
-      "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-01.jpg",
+    image: "/case-studies/zimaya-properties.webp",
     coverSecondary:
       "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-06.jpg",
     gallery: [
-      "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-01.jpg",
+      "/case-studies/zimaya-properties.webp",
       "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-06.jpg",
       "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-09.jpg",
       "https://mysticpr.com/wp-content/uploads/2025/10/5.jpg",
@@ -85,12 +86,11 @@ export const caseStudies: CaseStudy[] = [
     industry: "Celebrity & Lifestyle",
     year: "2024",
     location: "GCC",
-    image:
-      "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-03.jpg",
+    image: "/case-studies/hania-amir-x-mystic.webp",
     coverSecondary:
       "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-10.jpg",
     gallery: [
-      "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-03.jpg",
+      "/case-studies/hania-amir-x-mystic.webp",
       "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-10.jpg",
       "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-05.jpg",
       "https://mysticpr.com/wp-content/uploads/2025/10/3.jpg",
@@ -132,6 +132,7 @@ export const caseStudies: CaseStudy[] = [
     industry: "Real Estate",
     year: "2024",
     location: "Dubai, UAE",
+    hidden: true,
     image:
       "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-07.jpg",
     coverSecondary:
@@ -179,12 +180,11 @@ export const caseStudies: CaseStudy[] = [
     industry: "Real Estate Development",
     year: "2024",
     location: "UAE",
-    image:
-      "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-15.jpg",
+    image: "/case-studies/iman-developers.webp",
     coverSecondary:
       "https://mysticpr.com/wp-content/uploads/2025/01/Imaan.jpg",
     gallery: [
-      "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-15.jpg",
+      "/case-studies/iman-developers.webp",
       "https://mysticpr.com/wp-content/uploads/2025/01/Imaan.jpg",
       "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-02.jpg",
       "https://mysticpr.com/wp-content/uploads/2025/10/1.jpg",
@@ -221,16 +221,28 @@ export const caseStudies: CaseStudy[] = [
   }
 ];
 
+const publishedCaseStudyOrder = [
+  "hania-amir-x-mystic",
+  "iman-developers",
+  "zimaya-properties"
+] as const;
+
 export function getCaseStudyBySlug(slug: string) {
-  return caseStudies.find((item) => item.slug === slug);
+  return caseStudies.find((item) => item.slug === slug && !item.hidden);
+}
+
+export function getPublishedCaseStudies() {
+  return publishedCaseStudyOrder
+    .map((slug) => caseStudies.find((item) => item.slug === slug && !item.hidden))
+    .filter((item): item is CaseStudy => Boolean(item));
 }
 
 export function getCaseStudySlugs() {
-  return caseStudies.map((item) => item.slug);
+  return getPublishedCaseStudies().map((item) => item.slug);
 }
 
 /** Slim shape used by the homepage StoriesSlider */
-export const successStories = caseStudies.map((item) => ({
+export const successStories = getPublishedCaseStudies().map((item) => ({
   title: item.title,
   image: item.image,
   metric: item.metric,
