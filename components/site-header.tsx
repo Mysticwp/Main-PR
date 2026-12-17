@@ -10,8 +10,8 @@ type SiteHeaderProps = {
 };
 
 const logoByTheme = {
-  dark: "https://mysticpr.com/wp-content/uploads/2024/10/PR.png",
-  light: "https://mysticpr.com/wp-content/uploads/2024/11/PR-1.png"
+  dark: "/logos/pr-dark.png",
+  light: "/logos/pr-light.png"
 } as const;
 
 export function SiteHeader({

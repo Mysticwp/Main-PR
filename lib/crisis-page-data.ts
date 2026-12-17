@@ -1,7 +1,7 @@
 import { prClientLogos } from "@/lib/press-page-data";
 
 export const cmHeroImage =
-  "https://mysticpr.com/wp-content/uploads/2024/11/Crisis-Management.jpg";
+  "/remote/2024/11/Crisis-Management.jpg";
 
 export const cmClientLogos = prClientLogos;
 
@@ -43,25 +43,25 @@ export const cmApproach = [
     title: "Strategic Planning",
     description:
       "We sit down with you to understand the full scope of the situation and build a plan that fits your needs. No fluff - just practical, thoughtful strategies that have been proven to work.",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Strategic-Planning-2.jpg"
+    image: "/remote/2024/11/Strategic-Planning-2.jpg"
   },
   {
     title: "Clear Communication",
     description:
       "We'll help you deliver the right message, the right way. Whether it's a public statement or media interview prep, we'll make sure you're confident and ready for anything.",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Clear-Communication.jpg"
+    image: "/remote/2024/11/Clear-Communication.jpg"
   },
   {
     title: "Media Management",
     description:
       "We know how to work with the media to shift the story in your favor. Using our connections, we'll make sure your side is heard, helping you manage the narrative and protect your image.",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Media.jpg"
+    image: "/remote/2024/11/Media.jpg"
   },
   {
     title: "Long-term Recovery",
     description:
       "When the dust settles, we help you rebuild what's been damaged. From online presence to public trust, we work to repair and restore your reputation, making sure the crisis is truly behind you.",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Recovery.jpg"
+    image: "/remote/2024/11/Recovery.jpg"
   }
 ] as const;
 
@@ -78,7 +78,7 @@ export const cmChannels = [
 export const cmCaseStudy = {
   kicker: "CASE STUDY",
   title: "[Client/Brand Name] — [Crisis Type] Response",
-  image: "https://mysticpr.com/wp-content/uploads/2024/11/Recovery.jpg",
+  image: "/remote/2024/11/Recovery.jpg",
   blocks: [
     {
       label: "Situation",

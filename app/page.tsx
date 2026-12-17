@@ -23,38 +23,38 @@ import {
 
 const heroColumns = [
   [
-    "https://mysticpr.com/wp-content/uploads/2025/10/5.jpg",
-    "https://mysticpr.com/wp-content/uploads/2025/10/3.jpg",
-    "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-03.jpg",
-    "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-01.jpg",
-    "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-06.jpg",
-    "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-09.jpg"
+    "/hero/tile-01.webp",
+    "/hero/tile-04.webp",
+    "/hero/tile-07.webp",
+    "/hero/tile-10.webp",
+    "/hero/tile-13.webp",
+    "/hero/tile-16.webp"
   ],
   [
-    "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-15.jpg",
-    "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-02.jpg",
-    "https://mysticpr.com/wp-content/uploads/2025/10/1.jpg",
-    "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-07.jpg",
-    "https://mysticpr.com/wp-content/uploads/2025/10/4.jpg",
-    "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-04.jpg"
+    "/hero/tile-02.webp",
+    "/hero/tile-05.webp",
+    "/hero/tile-08.webp",
+    "/hero/tile-11.webp",
+    "/hero/tile-14.webp",
+    "/hero/tile-17.webp"
   ],
   [
-    "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-03.jpg",
-    "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-10.jpg",
-    "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-07.jpg",
-    "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-01.jpg",
-    "https://mysticpr.com/wp-content/uploads/2025/10/4.jpg",
-    "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-05.jpg"
+    "/hero/tile-03.webp",
+    "/hero/tile-06.webp",
+    "/hero/tile-09.webp",
+    "/hero/tile-12.webp",
+    "/hero/tile-15.webp",
+    "/hero/tile-18.webp"
   ]
 ];
 
 const clientLogos = [
-  "https://mysticpr.com/wp-content/uploads/2024/11/Logos-Resize-BW-21.png",
-  "https://mysticpr.com/wp-content/uploads/2024/11/Logos-Resize-BW-17.png",
-  "https://mysticpr.com/wp-content/uploads/2024/11/Logos-Resize-BW-15.png",
-  "https://mysticpr.com/wp-content/uploads/2024/11/Logos-Resize-BW-14.png",
-  "https://mysticpr.com/wp-content/uploads/2024/11/Logos-Resize-BW-13.png",
-  "https://mysticpr.com/wp-content/uploads/2024/11/Logos-Resize-BW-12.png"
+  "/brands/zimaya.webp",
+  "/brands/hmb-homes.webp",
+  "/brands/zedor.webp",
+  "/brands/butterfly.webp",
+  "/brands/meals-on-me.webp",
+  "/brands/mirha-homes.webp"
 ];
 
 const homeTitle = "PR Agency Dubai | Influencer Marketing & Media Relations";

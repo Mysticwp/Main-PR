@@ -1,78 +1,78 @@
 export const tmHeroVideo =
-  "https://mysticpr.com/wp-content/uploads/2024/11/Talent-Banner.mp4";
+  "/remote/2024/11/Talent-Banner.mp4";
 
 export const tmHeroImage =
-  "https://mysticpr.com/wp-content/uploads/2024/11/Talent-Management.jpg";
+  "/remote/2024/11/Talent-Management.webp";
 
 export const tmCategories = [
   {
     title: "Child Talent Boy",
     href: "/child-talent-boy",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Karim-Belarus.jpg"
+    image: "/remote/2024/11/Karim-Belarus.jpg"
   },
   {
     title: "Child Talent Girl",
     href: "/child-talent-girl",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Miral-Belarus.jpg"
+    image: "/remote/2024/11/Miral-Belarus.jpg"
   },
   {
     title: "Female Talent",
     href: "/female-talent",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Maria-Russian.png"
+    image: "/remote/2024/11/Maria-Russian.png"
   },
   {
     title: "Male Talent",
     href: "/male-talent",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Ivan-Russian.png"
+    image: "/remote/2024/11/Ivan-Russian.png"
   }
 ] as const;
 
 export const tmWork = [
   {
     title: "Neferthena campaign",
-    src: "https://mysticpr.com/wp-content/uploads/2024/11/neferthena-2.mp4",
+    src: "/remote/2024/11/neferthena-2.mp4",
     poster:
-      "https://mysticpr.com/wp-content/uploads/2024/11/neferthena-2-thumb-e1732616228889.png"
+      "/remote/2024/11/neferthena-2-thumb-e1732616228889.png"
   },
   {
     title: "One Beverly campaign",
-    src: "https://mysticpr.com/wp-content/uploads/2024/11/one-beverly.mp4",
-    poster: "https://mysticpr.com/wp-content/uploads/2024/11/one-beverly-thumb.png"
+    src: "/remote/2024/11/one-beverly.mp4",
+    poster: "/remote/2024/11/one-beverly-thumb.png"
   },
   {
     title: "Neferthena production",
-    src: "https://mysticpr.com/wp-content/uploads/2024/11/neferthne-1.mp4",
-    poster: "https://mysticpr.com/wp-content/uploads/2024/11/neferthne-1-thumb.png"
+    src: "/remote/2024/11/neferthne-1.mp4",
+    poster: "/remote/2024/11/neferthne-1-thumb.png"
   },
   {
     title: "Khaleej Pack campaign",
-    src: "https://mysticpr.com/wp-content/uploads/2025/01/2.mp4",
-    poster: "https://mysticpr.com/wp-content/uploads/2025/01/kheleej-ss.png"
+    src: "/remote/2025/01/2.mp4",
+    poster: "/remote/2025/01/kheleej-ss.png"
   },
   {
     title: "Brand campaign",
-    src: "https://mysticpr.com/wp-content/uploads/2025/01/1.mp4",
-    poster: "https://mysticpr.com/wp-content/uploads/2025/01/1.png"
+    src: "/remote/2025/01/1.mp4",
+    poster: "/remote/2025/01/1.png"
   },
   {
     title: "Khaleej Pack production",
-    src: "https://mysticpr.com/wp-content/uploads/2025/01/3.mp4",
-    poster: "https://mysticpr.com/wp-content/uploads/2025/01/khaleej-2-final.png"
+    src: "/remote/2025/01/3.mp4",
+    poster: "/remote/2025/01/khaleej-2-final.png"
   },
   {
     title: "Neferthena brand film",
-    src: "https://mysticpr.com/wp-content/uploads/2025/01/4.mp4",
-    poster: "https://mysticpr.com/wp-content/uploads/2025/01/neferthena-2.png"
+    src: "/remote/2025/01/4.mp4",
+    poster: "/remote/2025/01/neferthena-2.png"
   },
   {
     title: "HMB Homes campaign",
-    src: "https://mysticpr.com/wp-content/uploads/2025/01/5.mp4",
-    poster: "https://mysticpr.com/wp-content/uploads/2025/01/hmb-final.png"
+    src: "/remote/2025/01/5.mp4",
+    poster: "/remote/2025/01/hmb-final.png"
   },
   {
     title: "Neferthena shoot",
-    src: "https://mysticpr.com/wp-content/uploads/2025/01/6.mp4",
-    poster: "https://mysticpr.com/wp-content/uploads/2025/01/neferthena-3.png"
+    src: "/remote/2025/01/6.mp4",
+    poster: "/remote/2025/01/neferthena-3.png"
   }
 ] as const;
 

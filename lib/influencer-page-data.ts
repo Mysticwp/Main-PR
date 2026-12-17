@@ -1,52 +1,16 @@
 export const imClientLogos = [
-  {
-    name: "Goodyear",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Logos-Resize-BW-01.png"
-  },
-  {
-    name: "O2",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Logos-Resize-BW-02.png"
-  },
-  {
-    name: "Habtoor Palace",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Logos-Resize-BW-03.png"
-  },
-  {
-    name: "Mizuno",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Logos-Resize-BW-04.png"
-  },
-  {
-    name: "SNH Properties",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Logos-Resize-BW-05.png"
-  },
-  {
-    name: "Indian Delights",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Logos-Resize-BW-06.png"
-  },
-  {
-    name: "JSS Private School",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Logos-Resize-BW-07.png"
-  },
-  {
-    name: "Khaleej Pack",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Logos-Resize-BW-08.png"
-  },
-  {
-    name: "Mashriq Elite",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Logos-Resize-BW-09.png"
-  },
-  {
-    name: "HMB Homes",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Logos-Resize-BW-10.png"
-  },
-  {
-    name: "Imaan Developers",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Logos-Resize-BW-11.png"
-  },
-  {
-    name: "Empire Developments",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Logos-Resize-BW-12.png"
-  }
+  { name: "Goodyear", image: "/remote/2024/11/Logos-Resize-BW-01.png" },
+  { name: "O2", image: "/remote/2024/11/Logos-Resize-BW-02.png" },
+  { name: "Habtoor Palace", image: "/remote/2024/11/Logos-Resize-BW-03.png" },
+  { name: "Mizuno", image: "/remote/2024/11/Logos-Resize-BW-04.png" },
+  { name: "SNH Properties", image: "/remote/2024/11/Logos-Resize-BW-05.png" },
+  { name: "Indian Delights", image: "/remote/2024/11/Logos-Resize-BW-06.png" },
+  { name: "JSS Private School", image: "/remote/2024/11/Logos-Resize-BW-07.png" },
+  { name: "Khaleej Pack", image: "/remote/2024/11/Logos-Resize-BW-08.png" },
+  { name: "Mashriq Elite", image: "/remote/2024/11/Logos-Resize-BW-09.png" },
+  { name: "HMB Homes", image: "/remote/2024/11/Logos-Resize-BW-10.png" },
+  { name: "Imaan Developers", image: "/remote/2024/11/Logos-Resize-BW-11.png" },
+  { name: "Empire Developments", image: "/remote/2024/11/Logos-Resize-BW-12.webp" }
 ] as const;
 
 export const imApproach = [
@@ -132,7 +96,7 @@ export const imWork = [
       "Strong engagement-driven reach across Instagram and TikTok among UAE beauty audiences."
   },
   {
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-03.jpg",
+    image: "/remote/2024/11/Mystic-post-1920x1080-03.webp",
     title: "Wow Beauty - Multi-Platform Campaign",
     objective:
       "Drive brand visibility across Instagram, TikTok, and YouTube.",
@@ -153,7 +117,7 @@ export const imStories = [
   },
   {
     title: "Wow Beauty - Multi-Platform Campaign",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-03.jpg",
+    image: "/remote/2024/11/Mystic-post-1920x1080-03.webp",
     metric: "Macro + Micro",
     metricLabel: "Influencer tier",
     outcome:
@@ -260,88 +224,88 @@ export const imInfluencerTabs: {
     id: "mega",
     label: "Mega",
     influencers: [
-      { image: "https://mysticpr.com/wp-content/uploads/2024/11/Dr.-Mahru-Lutfi.jpg", followers: "9.9M" },
-      { image: "https://mysticpr.com/wp-content/uploads/2024/11/salama-Mohamed-1.jpg", followers: "1.6M" },
-      { image: "https://mysticpr.com/wp-content/uploads/2024/11/Danya-FM.jpg", followers: "1M" },
-      { image: "https://mysticpr.com/wp-content/uploads/2024/11/Eva-Zuk.jpg", followers: "1.4M" },
-      { image: "https://mysticpr.com/wp-content/uploads/2024/11/Lojain-Omran.jpg", followers: "11.8M" },
-      { image: "https://mysticpr.com/wp-content/uploads/2024/11/LJ-Loujain-Adada.jpg", followers: "1M" },
-      { image: "https://mysticpr.com/wp-content/uploads/2024/11/Dr.-Sara-Al-Madani-1.4M.jpg", followers: "1.4M" },
-      { image: "https://mysticpr.com/wp-content/uploads/2024/11/Taim-AlFalasi-1.jpg", followers: "4.7M" },
-      { image: "https://mysticpr.com/wp-content/uploads/2024/11/Noha-Nabil-1.jpg", followers: "13M" },
-      { image: "https://mysticpr.com/wp-content/uploads/2024/11/Narins-Beauty-1.jpg", followers: "12.7M" }
+      { image: "/remote/2024/11/Dr.-Mahru-Lutfi.jpg", followers: "9.9M" },
+      { image: "/remote/2024/11/salama-Mohamed-1.jpg", followers: "1.6M" },
+      { image: "/remote/2024/11/Danya-FM.jpg", followers: "1M" },
+      { image: "/remote/2024/11/Eva-Zuk.jpg", followers: "1.4M" },
+      { image: "/remote/2024/11/Lojain-Omran.jpg", followers: "11.8M" },
+      { image: "/remote/2024/11/LJ-Loujain-Adada.jpg", followers: "1M" },
+      { image: "/remote/2024/11/Dr.-Sara-Al-Madani-1.4M.jpg", followers: "1.4M" },
+      { image: "/remote/2024/11/Taim-AlFalasi-1.jpg", followers: "4.7M" },
+      { image: "/remote/2024/11/Noha-Nabil-1.jpg", followers: "13M" },
+      { image: "/remote/2024/11/Narins-Beauty-1.jpg", followers: "12.7M" }
     ]
   },
   {
     id: "macro",
     label: "Macro",
     influencers: [
-      { image: "https://mysticpr.com/wp-content/uploads/2024/11/Zeinab-Jaber.jpg", followers: "93.3K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2024/11/Rosemin.jpg", followers: "209K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2024/11/Laili-Mirza.jpg", followers: "266K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2024/11/Yasmin-Rajabpur.jpg", followers: "244K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2024/11/Sana-Sarfaraz.jpg", followers: "159K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2024/11/Hira-Usman.jpg", followers: "157K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2024/11/Faiza-Hasan.jpg", followers: "79.9K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2024/11/Farooq-Syed.jpg", followers: "238K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2024/11/Firas-Al-Msaddi.jpg", followers: "139K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/Samina.jpg", followers: "208K" }
+      { image: "/remote/2024/11/Zeinab-Jaber.jpg", followers: "93.3K" },
+      { image: "/remote/2024/11/Rosemin.jpg", followers: "209K" },
+      { image: "/remote/2024/11/Laili-Mirza.jpg", followers: "266K" },
+      { image: "/remote/2024/11/Yasmin-Rajabpur.jpg", followers: "244K" },
+      { image: "/remote/2024/11/Sana-Sarfaraz.jpg", followers: "159K" },
+      { image: "/remote/2024/11/Hira-Usman.jpg", followers: "157K" },
+      { image: "/remote/2024/11/Faiza-Hasan.jpg", followers: "79.9K" },
+      { image: "/remote/2024/11/Farooq-Syed.jpg", followers: "238K" },
+      { image: "/remote/2024/11/Firas-Al-Msaddi.jpg", followers: "139K" },
+      { image: "/remote/2025/01/Samina.jpg", followers: "208K" }
     ]
   },
   {
     id: "micro",
     label: "Micro",
     influencers: [
-      { image: "https://mysticpr.com/wp-content/uploads/2024/11/Lewis-Allsopp.jpg", followers: "24.8K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2024/11/Gabriel-Santon.jpg", followers: "21.2K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2024/11/Mariela.jpg", followers: "12.6K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2024/11/Claudia-Florentina.jpg", followers: "49.8K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/claudia-50K.jpg", followers: "50K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/Mzn-13K.jpg", followers: "13K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/shirin-22.4K.jpg", followers: "22.4K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/thamar-25K.jpg", followers: "25K" }
+      { image: "/remote/2024/11/Lewis-Allsopp.jpg", followers: "24.8K" },
+      { image: "/remote/2024/11/Gabriel-Santon.jpg", followers: "21.2K" },
+      { image: "/remote/2024/11/Mariela.jpg", followers: "12.6K" },
+      { image: "/remote/2024/11/Claudia-Florentina.jpg", followers: "49.8K" },
+      { image: "/remote/2025/01/claudia-50K.jpg", followers: "50K" },
+      { image: "/remote/2025/01/Mzn-13K.jpg", followers: "13K" },
+      { image: "/remote/2025/01/shirin-22.4K.jpg", followers: "22.4K" },
+      { image: "/remote/2025/01/thamar-25K.jpg", followers: "25K" }
     ]
   },
   {
     id: "nano",
     label: "Nano",
     influencers: [
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/Anjali-Rony3882.jpg", followers: "3.8K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/Emelie-Biarner-3829.jpg", followers: "3.8K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/Joyce-Julia-Hajal-7923.jpg", followers: "7.9K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/katya-tsaklidi-5222.jpg", followers: "5.2K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/Kyla-7041.jpg", followers: "7K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/Marie-Igumnova-7226.jpg", followers: "7.2K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/Sanam-6063.jpg", followers: "6K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/Sara-Catania-5263.jpg", followers: "5.2K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/Seda-Soyalp-4572.jpg", followers: "4.5K" }
+      { image: "/remote/2025/01/Anjali-Rony3882.jpg", followers: "3.8K" },
+      { image: "/remote/2025/01/Emelie-Biarner-3829.jpg", followers: "3.8K" },
+      { image: "/remote/2025/01/Joyce-Julia-Hajal-7923.jpg", followers: "7.9K" },
+      { image: "/remote/2025/01/katya-tsaklidi-5222.jpg", followers: "5.2K" },
+      { image: "/remote/2025/01/Kyla-7041.jpg", followers: "7K" },
+      { image: "/remote/2025/01/Marie-Igumnova-7226.jpg", followers: "7.2K" },
+      { image: "/remote/2025/01/Sanam-6063.jpg", followers: "6K" },
+      { image: "/remote/2025/01/Sara-Catania-5263.jpg", followers: "5.2K" },
+      { image: "/remote/2025/01/Seda-Soyalp-4572.jpg", followers: "4.5K" }
     ]
   },
   {
     id: "celebrities",
     label: "Celebrities",
     influencers: [
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/danya-1M.jpg", followers: "1M" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/ebraheem-1M.jpg", followers: "1M" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/farhana-2.9M.jpg", followers: "2.9M" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/khalid-3.1M.jpg", followers: "3.1M" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/lisa-1.3M.jpg", followers: "1.3M" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/lojain-11.8M.jpg", followers: "11.8M" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/noha-13.1M.jpg", followers: "13.1M" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/rawan-7.6M.jpg", followers: "7.6M" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/safa-1.4M.jpg", followers: "1.4M" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/zeina-986K.jpg", followers: "986K" }
+      { image: "/remote/2025/01/danya-1M.jpg", followers: "1M" },
+      { image: "/remote/2025/01/ebraheem-1M.jpg", followers: "1M" },
+      { image: "/remote/2025/01/farhana-2.9M.jpg", followers: "2.9M" },
+      { image: "/remote/2025/01/khalid-3.1M.jpg", followers: "3.1M" },
+      { image: "/remote/2025/01/lisa-1.3M.jpg", followers: "1.3M" },
+      { image: "/remote/2025/01/lojain-11.8M.jpg", followers: "11.8M" },
+      { image: "/remote/2025/01/noha-13.1M.jpg", followers: "13.1M" },
+      { image: "/remote/2025/01/rawan-7.6M.jpg", followers: "7.6M" },
+      { image: "/remote/2025/01/safa-1.4M.jpg", followers: "1.4M" },
+      { image: "/remote/2025/01/zeina-986K.jpg", followers: "986K" }
     ]
   },
   {
     id: "podcasters",
     label: "Podcasters",
     influencers: [
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/ab-2.8M.jpg", followers: "2.8M" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/Annie-1.8K.jpg", followers: "1.8K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/noor-start-15.9M.jpg", followers: "15.9M" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/nur-17.6K.jpg", followers: "17.6K" },
-      { image: "https://mysticpr.com/wp-content/uploads/2025/01/walid-8.8K.jpg", followers: "8.8K" }
+      { image: "/remote/2025/01/ab-2.8M.jpg", followers: "2.8M" },
+      { image: "/remote/2025/01/Annie-1.8K.jpg", followers: "1.8K" },
+      { image: "/remote/2025/01/noor-start-15.9M.jpg", followers: "15.9M" },
+      { image: "/remote/2025/01/nur-17.6K.jpg", followers: "17.6K" },
+      { image: "/remote/2025/01/walid-8.8K.jpg", followers: "8.8K" }
     ]
   }
 ];

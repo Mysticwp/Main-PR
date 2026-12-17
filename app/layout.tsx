@@ -79,7 +79,7 @@ export default function RootLayout({
     "@type": "ProfessionalService",
     name: "Mystic PR",
     url: siteUrl,
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/PR-1.png",
+    image: "/remote/2024/11/PR-1.png",
     description:
       "Dubai-based PR consultancy specializing in strategic communication, influencer marketing, media outreach, and talent management.",
     areaServed: "Dubai",

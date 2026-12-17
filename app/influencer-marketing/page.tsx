@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://mysticpr.com/wp-content/uploads/2024/11/img-51-copyright.jpg",
+        url: "/remote/2024/11/img-51-copyright.jpg",
         alt: "Mystic PR influencer marketing campaign"
       }
     ]
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     title: "Influencer Marketing Agency in Dubai | Mystic PR",
     description:
       "Cut through the noise with the right influencers for your brand - vetted talent, data-led strategy, and measurable results across the UAE.",
-    images: ["https://mysticpr.com/wp-content/uploads/2024/11/img-51-copyright.jpg"]
+    images: ["/remote/2024/11/img-51-copyright.jpg"]
   }
 };
 
@@ -125,7 +125,7 @@ export default function InfluencerMarketingPage() {
 
             <div className="mpr-im-hero__media">
               <video
-                src="https://mysticpr.com/wp-content/uploads/2024/11/Web-Project.mp4"
+                src="/remote/2024/11/Web-Project.mp4"
                 autoPlay
                 muted
                 loop

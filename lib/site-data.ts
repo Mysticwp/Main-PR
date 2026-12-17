@@ -45,7 +45,7 @@ export const services: ServicePage[] = [
     slug: "influencer-marketing",
     title: "Influencer Marketing",
     href: "/influencer-marketing",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Influencer-Marketing.jpg",
+    image: "/remote/2024/11/Influencer-Marketing.jpg",
     summary:
       "Dubai's leading influencer marketing agency — cut through the noise with creators who make your brand the center of attention through strategy, creativity, and analytics.",
     body: [
@@ -100,7 +100,7 @@ export const services: ServicePage[] = [
     slug: "crisis-management",
     title: "Crisis Management",
     href: "/crisis-management",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Crisis-Management.jpg",
+    image: "/remote/2024/11/Crisis-Management.jpg",
     summary:
       "Protect your reputation with expert crisis communication in Dubai — timely message control, stakeholder coordination, and rapid-response planning.",
     body: [
@@ -178,7 +178,7 @@ export const services: ServicePage[] = [
     slug: "talent-management",
     title: "Talent Management",
     href: "/talent-management",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Talent-Management.jpg",
+    image: "/remote/2024/11/Talent-Management.webp",
     summary:
       "UAE talent management built for fit, growth, and long-term brand value — connecting you with exceptional talent across the region.",
     body: [
@@ -252,7 +252,7 @@ export const services: ServicePage[] = [
     slug: "press-release-media-outreach",
     title: "Press Release & Media Outreach",
     href: "/press-release-and-media-outreach",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Press-Release.jpg",
+    image: "/remote/2024/11/Press-Release.webp",
     summary:
       "Amplify your announcements with press release distribution in the UAE — strategic outreach and stories built for earned media visibility.",
     body: [
@@ -321,7 +321,7 @@ export const services: ServicePage[] = [
     slug: "celebrity-management",
     title: "Celebrity Management",
     href: "/celebrity-management",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Celebrity-Management.jpg",
+    image: "/remote/2024/11/Celebrity-Management.webp",
     summary:
       "Create memorable public moments with celebrity management in Dubai — partnerships, event appearances, and strategic brand alignment.",
     body: [
@@ -409,25 +409,25 @@ export const team = [
     name: "Abdullah Gadit",
     role: "CEO & Founder",
     bio: "Leads Mystic PR’s vision across strategy, partnerships, and high-stakes brand storytelling for regional and international clients.",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/abdullah-1-scaled.jpg"
+    image: "/remote/2024/11/abdullah-1-scaled.webp"
   },
   {
     name: "Fahad Tariq",
     role: "Strategic Operations Head",
     bio: "Owns campaign operations, delivery quality, and cross-team coordination so every brief moves from insight to measurable execution.",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Fahad-2048x2048-1.jpg"
+    image: "/remote/2024/11/Fahad-2048x2048-1.webp"
   },
   {
     name: "Saad Bin Farrukh",
     role: "Account Director",
     bio: "Builds long-term client relationships and steers account strategy across media outreach, talent, and reputation programs.",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Saad-2048x2048-1.jpg"
+    image: "/remote/2024/11/Saad-2048x2048-1.webp"
   },
   {
     name: "Uswah Khan",
     role: "PR Manager",
     bio: "Crafts narratives, manages media relationships, and turns announcements into coverage that strengthens brand credibility.",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Uswa-1.jpg"
+    image: "/remote/2024/11/Uswa-1.webp"
   }
 ];
 
@@ -468,57 +468,57 @@ export const aboutTeam = [
   {
     name: "Abdullah Gadit",
     role: "CEO & Founder",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/abdullah-1-scaled.jpg"
+    image: "/remote/2024/11/abdullah-1-scaled.webp"
   },
   {
     name: "Uswah Khan",
     role: "PR Manager",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Uswa-1.jpg"
+    image: "/remote/2024/11/Uswa-1.webp"
   },
   {
     name: "Afzal Amin",
     role: "Production Head",
-    image: "https://mysticpr.com/wp-content/uploads/2026/07/Afzal-Amin.webp"
+    image: "/remote/2026/07/Afzal-Amin.webp"
   },
   {
     name: "Anshruta Parihar",
     role: "Account Director",
-    image: "https://mysticpr.com/wp-content/uploads/2026/07/Anshruta-Parihar.webp"
+    image: "/remote/2026/07/Anshruta-Parihar.webp"
   },
   {
     name: "Fahad Tariq",
     role: "Strategic Operations Head",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Fahad-2048x2048-1.jpg"
+    image: "/remote/2024/11/Fahad-2048x2048-1.webp"
   },
   {
     name: "Rabecca",
     role: "Executive Secretary to the CEO",
-    image: "https://mysticpr.com/wp-content/uploads/2026/07/Rabecca.webp"
+    image: "/remote/2026/07/Rabecca.webp"
   },
   {
     name: "Saad Bin Farrukh",
     role: "Account Director",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Saad-2048x2048-1.jpg"
+    image: "/remote/2024/11/Saad-2048x2048-1.webp"
   },
   {
     name: "Fabiha Kazim",
     role: "Social Media Executive",
-    image: "https://mysticpr.com/wp-content/uploads/2024/11/Fabiha-2048x2048-1.jpg"
+    image: "/remote/2024/11/Fabiha-2048x2048-1.jpg"
   },
   {
     name: "Wajiha Khan",
     role: "Marketing Manager",
-    image: "https://mysticpr.com/wp-content/uploads/2026/07/Wajiha-Khan.webp"
+    image: "/remote/2026/07/Wajiha-Khan.webp"
   },
   {
     name: "Mariam Nazeer",
     role: "Content Manager",
-    image: "https://mysticpr.com/wp-content/uploads/2026/07/Marium-Nazeer.webp"
+    image: "/remote/2026/07/Marium-Nazeer.webp"
   },
   {
     name: "Daniyal Rais",
     role: "Video Editor and Animator",
-    image: "https://mysticpr.com/wp-content/uploads/2026/07/Daniyal-Rais.webp"
+    image: "/remote/2026/07/Daniyal-Rais.webp"
   }
 ];
 
@@ -532,7 +532,7 @@ export const featuredIn = [
       "Crystal Bay launches Vue Dorée – its 2nd project in 5 months – at Dubai Islands",
     href: "https://www.zawya.com/en/press-release/companies-news/crystal-bay-launches-vue-doree-its-2nd-project-in-5-months-at-dubai-islands-as-real-estate-market-continues-to-grow-hh7pa7rz",
     image:
-      "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-06.jpg"
+      "/remote/2024/11/Mystic-post-1920x1080-06.webp"
   },
   {
     name: "Khaleej Times",
@@ -541,7 +541,7 @@ export const featuredIn = [
       "Crystal Bay Azure Developments launches Vue Dorée boutique luxury project on Dubai Islands",
     href: "https://www.khaleejtimes.com/business/new-project-launches-to-boost-housing-supply-in-dubai",
     image:
-      "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-09.jpg"
+      "/remote/2024/11/Mystic-post-1920x1080-09.webp"
   },
   {
     name: "Khaleej Times",
@@ -601,7 +601,7 @@ export const featuredIn = [
     note: "Iman Developers · Oxford Cove",
     headline: "IMAN Developers launches Oxford Cove in JVC Dubai",
     href: "https://www.zawya.com/en/business/real-estate/iman-developers-launches-oxford-cove-in-jvc-dubai-340753",
-    image: "https://mysticpr.com/wp-content/uploads/2025/01/Imaan.jpg"
+    image: "/remote/2025/01/Imaan.jpg"
   },
   {
     name: "MSN",
@@ -635,7 +635,7 @@ export const featuredIn = [
     headline:
       "Mashriq Elite delivers Floarea Grande as it advances Dh1bln+ portfolio across five Dubai communities",
     href: "https://www.zawya.com/en/press-release/companies-news/mashriq-elite-delivers-floarea-grande-as-it-advances-dh1bln-portfolio-across-five-dubai-communities-334486",
-    image: "https://mysticpr.com/wp-content/uploads/2025/01/Mashriq.jpg"
+    image: "/remote/2025/01/Mashriq.jpg"
   }
 ];
 

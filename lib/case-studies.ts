@@ -38,13 +38,13 @@ export const caseStudies: CaseStudy[] = [
     location: "Dubai, UAE",
     image: "/case-studies/zimaya-properties.webp",
     coverSecondary:
-      "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-06.jpg",
+      "/remote/2024/11/Mystic-post-1920x1080-06.webp",
     gallery: [
       "/case-studies/zimaya-properties.webp",
-      "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-06.jpg",
-      "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-09.jpg",
-      "https://mysticpr.com/wp-content/uploads/2025/10/5.jpg",
-      "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-02.jpg"
+      "/remote/2024/11/Mystic-post-1920x1080-06.webp",
+      "/remote/2024/11/Mystic-post-1920x1080-09.webp",
+      "/remote/2025/10/5.webp",
+      "/remote/2024/11/Mystic-post-1920x1080-02.webp"
     ],
     metric: "4.8M+",
     metricLabel: "Campaign reach",
@@ -88,13 +88,13 @@ export const caseStudies: CaseStudy[] = [
     location: "GCC",
     image: "/case-studies/hania-amir-x-mystic.webp",
     coverSecondary:
-      "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-10.jpg",
+      "/remote/2024/11/Mystic-post-1920x1080-10.webp",
     gallery: [
       "/case-studies/hania-amir-x-mystic.webp",
-      "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-10.jpg",
-      "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-05.jpg",
-      "https://mysticpr.com/wp-content/uploads/2025/10/3.jpg",
-      "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-04.jpg"
+      "/remote/2024/11/Mystic-post-1920x1080-10.webp",
+      "/remote/2024/11/Mystic-post-1920x1080-05.webp",
+      "/remote/2025/10/3.webp",
+      "/remote/2024/11/Mystic-post-1920x1080-04.webp"
     ],
     metric: "2.1M+",
     metricLabel: "Social impressions",
@@ -134,15 +134,15 @@ export const caseStudies: CaseStudy[] = [
     location: "Dubai, UAE",
     hidden: true,
     image:
-      "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-07.jpg",
+      "/remote/2024/11/Mystic-post-1920x1080-07.webp",
     coverSecondary:
-      "https://mysticpr.com/wp-content/uploads/2025/01/hmb-final.png",
+      "/remote/2025/01/hmb-final.png",
     gallery: [
-      "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-07.jpg",
-      "https://mysticpr.com/wp-content/uploads/2025/01/hmb-final.png",
-      "https://mysticpr.com/wp-content/uploads/2025/01/HMB.jpg",
-      "https://mysticpr.com/wp-content/uploads/2025/10/4.jpg",
-      "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-04.jpg"
+      "/remote/2024/11/Mystic-post-1920x1080-07.webp",
+      "/remote/2025/01/hmb-final.png",
+      "/remote/2025/01/HMB.jpg",
+      "/remote/2025/10/4.webp",
+      "/remote/2024/11/Mystic-post-1920x1080-04.webp"
     ],
     metric: "+160%",
     metricLabel: "Earned mentions",
@@ -182,13 +182,13 @@ export const caseStudies: CaseStudy[] = [
     location: "UAE",
     image: "/case-studies/iman-developers.webp",
     coverSecondary:
-      "https://mysticpr.com/wp-content/uploads/2025/01/Imaan.jpg",
+      "/remote/2025/01/Imaan.jpg",
     gallery: [
       "/case-studies/iman-developers.webp",
-      "https://mysticpr.com/wp-content/uploads/2025/01/Imaan.jpg",
-      "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-02.jpg",
-      "https://mysticpr.com/wp-content/uploads/2025/10/1.jpg",
-      "https://mysticpr.com/wp-content/uploads/2024/11/Mystic-post-1920x1080-09.jpg"
+      "/remote/2025/01/Imaan.jpg",
+      "/remote/2024/11/Mystic-post-1920x1080-02.webp",
+      "/remote/2025/10/1.webp",
+      "/remote/2024/11/Mystic-post-1920x1080-09.webp"
     ],
     metric: "35+",
     metricLabel: "Media placements",
